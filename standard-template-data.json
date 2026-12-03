@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.17.0",
-    "generatedAt": "2026-12-03T00:52:12.215132487Z",
+    "version": "1.18.0",
+    "generatedAt": "2026-12-03T00:57:02.325576326Z",
     "templateType": "trip_l",
     "propertyId": "8dfbd7d9-8d27-41d8-ac1d-246ea7965e4d",
     "homepageId": "01a0b207-1005-7b32-9036-8ac02b189c89"
@@ -131,17 +131,9 @@
             "blockId": null
           },
           {
-            "id": "01a1c321-2c4a-7aba-a8d8-fa0eca5af695",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1794275093253-oqt5i7gyab.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
             "id": "01a23960-dc3b-7f75-a1bb-34709b154248",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1796258977905-bde1jrge8w.jpg",
-            "sortOrder": 2,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -149,7 +141,7 @@
           {
             "id": "01a23960-db0e-777e-a478-3685fc5a5d88",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1796258977902-kfhp0vchu0.jpg",
-            "sortOrder": 3,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -157,15 +149,7 @@
           {
             "id": "01a23960-da45-755e-9295-57cc46a44566",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1796258977912-wqxwyp6336.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a21c50-aebf-7df4-880b-dec0497065a0",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1795771379084-d1xqbczn16.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -173,15 +157,7 @@
           {
             "id": "01a21c50-af2e-7e35-b125-0331fa56ded0",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1795771379089-jswfwggmyw.jpg",
-            "sortOrder": 6,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1c321-2c9b-76d3-82aa-2d4026e9a425",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1794275093261-y85pow3vxh.jpg",
-            "sortOrder": 7,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -189,7 +165,7 @@
           {
             "id": "01a21c50-afb5-7933-97ee-f42fe2ad30e5",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1795771379088-vswmnijg18.jpg",
-            "sortOrder": 8,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -197,7 +173,7 @@
           {
             "id": "01a21c50-aeee-728e-9b4d-0130e72e6479",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4e4ddec9-3b3b-4327-87a5-87e19609fe7e/main/1795771379089-y0e0vj5t2d.jpg",
-            "sortOrder": 9,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
